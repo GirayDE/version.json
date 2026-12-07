@@ -1,6 +1,6 @@
 {
-  "latestVersion": "4.3.99",
-  "versionCode": 21807,
+  "latestVersion": "4.4.03",
+  "versionCode": 21992,
   "swfUrl": "https://raw.githubusercontent.com/GirayDE/version.json/main/ADBLoader.swf",
   "changelog": "Perbaikan fitur bot combat & optimasi performa",
   "forceUpdate": true
