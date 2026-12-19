@@ -2,6 +2,53 @@
   "latestVersion": "4.4.03",
   "versionCode": 21992,
   "swfUrl": "https://raw.githubusercontent.com/GirayDE/version.json/main/ADBLoader.swf",
-  "changelog": "Perbaikan fitur bot combat & optimasi performa",
+  "changelog": "# Project Update - Version 4.5 (Patch 75)
+
+![Version](https://img.shields.io/badge/version-4.5-blue.svg)
+![Patch](https://img.shields.io/badge/patch-75-green.svg)
+
+Welcome to the release notes for **Version 4.5, Patch 75**. This update focuses on critical bug fixes, stability improvements, and the introduction of several new features to enhance your experience.
+
+---
+
+## 🛠️ Update Info & Bug Fixes
+
+What has been fixed and updated in **version 4.5, patch 75**:
+
+1. **Bot Manager:** Fixed issues with item pickup.
+2. **Skill Manager:** Fixed delays in skill usage.
+3. **Stability:** Resolved an issue where the Bot Manager would stop unexpectedly.
+4. **Connectivity:** Fixed various functional issues that were causing disconnections (DCs).
+5. **General Fixes:** Addressed several features that were not functioning correctly.
+6. **Quest Tracker:** Fixed tracking issues. 
+   > *Note: Some related issues remain unresolved in this update and will be addressed in a future update.*
+7. **Miscellaneous:** Patched bugs across various features, including the Options menu, Bot Manager, Quest Tracker, and others.
+
+---
+
+## ✨ New Features
+
+Here are the new features added in this release:
+
+1. **Map Logger**
+2. **Fast Buy** (Travel and Buy)
+3. **Auto Pickup**
+4. **Class Type Identifier**
+5. **Movable (draggable) damage text** for players and monsters
+6. **Collision Disabler**
+7. **DC Protection**
+8. **DC Skipper**
+9. **Customizable Drop Notifications** (includes timer settings)
+10. **Drop Item Menu**
+11. **Universal Button Function:** Added across all tabs to allow simultaneous execution.
+    > *Note: Currently in the testing phase; not yet fully functional or perfected.*
+12. **"Maid" Remake Combat:** Added new combat types along with various battle/combat system improvements.
+
+---
+![Information](https://img.shields.io/badge/Information-Notice!-blue.svg)
+#Regarding the application's engine, the options include:
+1. Adobe engine: utilizes the full Adobe engine.
+2. New! Ruffles engine (from AE): lightweight and stable, though occasional errors and disconnections (DCs) may still occur.
+> *Note: maybe not every device will support and stable, but on my devices tested very stable and playable smooth animation.*",
   "forceUpdate": true
 }
